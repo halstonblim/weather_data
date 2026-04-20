@@ -1,3 +1,6 @@
+[![CI Status](https://github.com/halstonblim/weather_data/actions/workflows/weather-sync.yml/badge.svg)](https://github.com/halstonblim/weather_data/actions/workflows/weather-sync.yml)
+[![Hugging Face Space](https://img.shields.io/badge/Hugging%20Face–Space-orange?logo=huggingface&style=flat-square)](https://huggingface.co/datasets/hblim/weather_data)
+
 # weather_data
 
 This repo schedules a GitHub Actions job that scrapes each station listed in
