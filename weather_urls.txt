@@ -1,0 +1,10 @@
+https://www.weather.gov/wrh/timeseries?site=KMDW
+https://www.weather.gov/wrh/timeseries?site=KLAX
+https://www.weather.gov/wrh/timeseries?site=KMIA
+https://www.weather.gov/wrh/timeseries?site=KNYC
+https://www.weather.gov/wrh/timeseries?site=KLAS
+https://www.weather.gov/wrh/timeseries?site=KAUS
+https://www.weather.gov/wrh/timeseries?site=KATL
+https://www.weather.gov/wrh/timeseries?site=KDCA
+https://www.weather.gov/wrh/timeseries?site=KSFO
+https://www.weather.gov/wrh/timeseries?site=KDFW
